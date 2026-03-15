@@ -1,0 +1,2 @@
+# chess-ai
+auto mode
